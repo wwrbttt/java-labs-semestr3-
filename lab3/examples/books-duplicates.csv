@@ -1,0 +1,3 @@
+type;isbn;title;authors;year;genre;onLoan;course;printRun;subtitle
+BOOK;edition-1;Одинаковое название;Автор;2020;роман;false;;;первое издание
+BOOK;edition-2;Одинаковое название;Другой автор;2021;роман;false;;;второе издание

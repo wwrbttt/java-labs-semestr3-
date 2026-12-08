@@ -1,0 +1,70 @@
+{
+  "schema_version" : 1,
+  "books" : [ {
+    "type" : "BOOK",
+    "isbn" : "gen-008892",
+    "title" : "Книга 008892",
+    "authors" : "Автор 42",
+    "year" : 1991,
+    "genre" : "роман",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "издание 8892"
+  }, {
+    "type" : "TEXTBOOK",
+    "isbn" : "gen-000452",
+    "title" : "Книга 000452",
+    "authors" : "Автор 2",
+    "year" : 2001,
+    "genre" : "учебник",
+    "onLoan" : false,
+    "course" : 2,
+    "printRun" : 1451,
+    "subtitle" : "издание 452"
+  }, {
+    "type" : "ANTIQUARIAN",
+    "isbn" : "gen-000151",
+    "title" : "Книга 000151",
+    "authors" : "Автор 1",
+    "year" : 1890,
+    "genre" : "классика",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "издание 151"
+  }, {
+    "type" : "TEXTBOOK",
+    "isbn" : "gen-000026",
+    "title" : "Книга 000026",
+    "authors" : "Автор 26",
+    "year" : 2000,
+    "genre" : "учебник",
+    "onLoan" : false,
+    "course" : 2,
+    "printRun" : 1025,
+    "subtitle" : "издание 26"
+  }, {
+    "type" : "ANTIQUARIAN",
+    "isbn" : "gen-000007",
+    "title" : "Книга 000007",
+    "authors" : "Автор 7",
+    "year" : 1836,
+    "genre" : "классика",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "издание 7"
+  }, {
+    "type" : "BOOK",
+    "isbn" : "gen-000006",
+    "title" : "Книга 000006",
+    "authors" : "Автор 6",
+    "year" : 1955,
+    "genre" : "роман",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "издание 6"
+  }, {
+    "type" : "ANTIQUARIAN",
