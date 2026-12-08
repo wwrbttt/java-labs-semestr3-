@@ -1,0 +1,52 @@
+{
+  "schema_version" : 2,
+  "books" : [ {
+    "type" : "BOOK",
+    "isbn" : "b-1",
+    "title" : "Мартин Иден",
+    "authors" : "Джек Лондон",
+    "year" : 1909,
+    "genre" : "роман",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "первое издание",
+    "rating" : 4.5
+  }, {
+    "type" : "ANTIQUARIAN",
+    "isbn" : "a-1",
+    "title" : "Евгений Онегин",
+    "authors" : "А. С. Пушкин",
+    "year" : 1833,
+    "genre" : "поэзия",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "",
+    "rating" : 4.5
+  }, {
+    "type" : "TEXTBOOK",
+    "isbn" : "t-1",
+    "title" : "Программирование",
+    "authors" : "Автор",
+    "year" : 2021,
+    "genre" : "учебник",
+    "onLoan" : true,
+    "course" : 2,
+    "printRun" : 1000,
+    "subtitle" : "примеры; задачи",
+    "rating" : 4.5
+  }, {
+    "type" : "BOOK",
+    "isbn" : "b-2",
+    "title" : "Мартин Иден",
+    "authors" : "Джек Лондон",
+    "year" : 2020,
+    "genre" : "роман",
+    "onLoan" : true,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "другое издание",
+    "rating" : 4.5
+  } ]
+}

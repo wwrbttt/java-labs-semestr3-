@@ -1,0 +1,59 @@
+{
+  "schema_version" : 1,
+  "books" : [ {
+    "type" : "BOOK",
+    "isbn" : "978-5-17",
+    "title" : "Мартин Иден",
+    "authors" : "Джек Лондон",
+    "year" : 1909,
+    "genre" : "роман",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "история писателя"
+  }, {
+    "type" : "ANTIQUARIAN",
+    "isbn" : "old-001",
+    "title" : "Евгений Онегин",
+    "authors" : "А. С. Пушкин",
+    "year" : 1833,
+    "genre" : "поэзия",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : "роман в стихах"
+  }, {
+    "type" : "TEXTBOOK",
+    "isbn" : "978-5-4461",
+    "title" : "Java. Полное руководство",
+    "authors" : "Герберт Шилдт",
+    "year" : 2021,
+    "genre" : "учебная литература",
+    "onLoan" : true,
+    "course" : 2,
+    "printRun" : 1000,
+    "subtitle" : "основы программирования"
+  }, {
+    "type" : "BOOK",
+    "isbn" : "978-5-389",
+    "title" : "Книга \"Маленький принц\"",
+    "authors" : "Антуан де Сент-Экзюпери",
+    "year" : 1943,
+    "genre" : "сказка",
+    "onLoan" : true,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : ""
+  }, {
+    "type" : "BOOK",
+    "isbn" : "978-5-04",
+    "title" : "Рассказы; избранное",
+    "authors" : "А. П. Чехов",
+    "year" : 2020,
+    "genre" : "рассказы",
+    "onLoan" : false,
+    "course" : null,
+    "printRun" : null,
+    "subtitle" : ""
+  } ]
+}

@@ -1,0 +1,15 @@
+/* стандартные элементы javafx, как во второй лабораторной */
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+.muted { -fx-text-fill: #555555; }
+.card {
+    -fx-padding: 12;
+    -fx-border-color: #d0d0d0;
+    -fx-border-radius: 3;
+}
+.code-area {
+    -fx-font-family: "Menlo", "Courier New", monospace;
+    -fx-font-size: 12px;
+}
