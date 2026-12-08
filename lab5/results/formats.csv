@@ -1,0 +1,3 @@
+format;books;repeats;bytes;save_ms;load_ms
+JSON;10000;5;3175476;27.221;26.697
+BIN;10000;5;1271108;405.087;85.790

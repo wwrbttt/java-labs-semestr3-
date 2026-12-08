@@ -1,0 +1,14 @@
+{
+  "type": "BOOK",
+  "isbn": "demo-101",
+  "title": "Пример книги — новое название",
+  "authors": "Автор",
+  "year": 2024,
+  "genre": "учебная",
+  "onLoan": false,
+  "course": null,
+  "printRun": null,
+  "subtitle": "для проверки REST",
+  "rating": 4.5,
+  "note": "изменена через PUT"
+}

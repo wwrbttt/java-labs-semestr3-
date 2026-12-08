@@ -1,0 +1,8 @@
+type;isbn;title;authors;year;genre;onLoan;course;printRun;subtitle
+BOOK;demo-Г;Г;Автор;2020;роман;false;;;пример дерева
+BOOK;demo-Б;Б;Автор;2020;роман;false;;;пример дерева
+BOOK;demo-А;А;Автор;2020;роман;false;;;пример дерева
+BOOK;demo-В;В;Автор;2020;роман;false;;;пример дерева
+BOOK;demo-Е;Е;Автор;2020;роман;false;;;пример дерева
+BOOK;demo-Д;Д;Автор;2020;роман;false;;;пример дерева
+BOOK;demo-Ж;Ж;Автор;2020;роман;false;;;пример дерева
