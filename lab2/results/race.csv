@@ -1,0 +1,3 @@
+mode;expected;actual;valid;time_ms;threads;bookkeeping_counter
+unprotected;10000;9996;false;3,697;4;8818
+protected;10000;10000;true;6,206;4;10000
